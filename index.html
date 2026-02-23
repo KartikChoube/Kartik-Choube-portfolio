@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kartik Choube - Software Engineer & Python Developer specializing in Backend Systems and Web Applications">
+    <meta name="keywords" content="Software Engineer, Python Developer, Backend, Flask, Django, Portfolio">
+    <meta name="author" content="Kartik Choube">
+    <title>Kartik Choube | Software Engineer | Backend Specialist</title>
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Loading Spinner -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="code-loader">
+                <span>&lt;/&gt;</span>
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon">{</span>KC<span class="logo-icon">}</span>
+            </a>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+                <a href="#about" class="nav-link"><i class="fas fa-user"></i> About</a>
+                <a href="#skills" class="nav-link"><i class="fas fa-code"></i> Skills</a>
+                <a href="#projects" class="nav-link"><i class="fas fa-project-diagram"></i> Projects</a>
+                <a href="#daily-coding" class="nav-link"><i class="fas fa-laptop-code"></i> Daily Coding</a>
+                <a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="particles" id="particles-js"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+                <h4 class="hero-subtitle">Hello, I'm</h4>
+                <h1 class="hero-title">
+                    <span class="gradient-text">Kartik Choube</span>
+                </h1>
+                <div class="typewriter-container">
+                    <span class="typewriter-static">I'm a </span>
+                    <span class="typewriter" id="typewriter"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <p class="hero-description">
+                    I craft robust backend systems, build full-stack web applications, 
+                    and explore new technologies with clean, efficient code.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary glow">
+                        <i class="fas fa-rocket"></i> View Projects
+                    </a>
+                    <a href="assets/resume.pdf" download class="btn btn-secondary">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <i class="fas fa-paper-plane"></i> Contact Me
+                    </a>
+                </div>
+                
+                <!-- Tech Stack Icons -->
+                <div class="tech-stack">
+                    <div class="tech-icon" title="Python">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="tech-icon" title="Flask">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <div class="tech-icon" title="Django">
+                        <i class="fab fa-django"></i>
+                    </div>
+                    <div class="tech-icon" title="Database">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="tech-icon" title="JavaScript">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <div class="tech-icon" title="Git">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image" data-aos="fade-left" data-aos-duration="1000">
+                <div class="floating-card">
+                    <div class="card-header">
+                        <div class="card-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <span class="card-title">portfolio.html</span>
+                    </div>
+                    <div class="code-snippet">
+                        <pre><code>
+<span class="code-comment">&lt;!-- My Portfolio Website --&gt;</span>
+&lt;<span class="code-keyword">section</span> <span class="code-function">class</span>=<span class="code-string">"hero"</span>&gt;
+    &lt;<span class="code-keyword">h1</span>&gt;<span class="code-string">Kartik Choube</span>&lt;/<span class="code-keyword">h1</span>&gt;
+    &lt;<span class="code-keyword">p</span>&gt;<span class="code-string">Backend Developer</span>&lt;/<span class="code-keyword">p</span>&gt;
+    &lt;<span class="code-keyword">div</span> <span class="code-function">class</span>=<span class="code-string">"tech-stack"</span>&gt;
+        &lt;<span class="code-keyword">i</span> <span class="code-function">class</span>=<span class="code-string">"fab fa-python"</span>&gt;&lt;/<span class="code-keyword">i</span>&gt;
+        &lt;<span class="code-keyword">i</span> <span class="code-function">class</span>=<span class="code-string">"fas fa-flask"</span>&gt;&lt;/<span class="code-keyword">i</span>&gt;
+    &lt;/<span class="code-keyword">div</span>&gt;
+&lt;/<span class="code-keyword">section</span>&gt;
+                        </code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span class="scroll-text">Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">01.</span> About Me
+            </h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <div class="about-card">
+                        <h3>The Engineer Behind the Code</h3>
+                        <p class="about-description">
+                            I'm a passionate Electronics & Computer Science Engineering student with 
+                            a strong focus on Python development and backend systems. My journey in 
+                            software engineering is driven by solving complex problems and building 
+                            efficient, scalable solutions.
+                        </p>
+                        <p class="about-description">
+                            Currently enhancing my expertise through full-stack projects and exploring 
+                            new technologies. I thrive on creating clean, maintainable code and 
+                            learning from every line I write.
+                        </p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-server"></i>
+                                </div>
+                                <div>
+                                    <h4>Backend Systems</h4>
+                                    <p>Flask, Django, REST APIs</p>
+                                </div>
+                            </div>
+                            <div class="highlight">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-laptop-code"></i>
+                                </div>
+                                <div>
+                                    <h4>Full Stack Development</h4>
+                                    <p>HTML, CSS, JavaScript, Python</p>
+                                </div>
+                            </div>
+                            <div class="highlight">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div>
+                                    <h4>Database Design</h4>
+                                    <p>MySQL, SQLite, basic queries</p>
+                                </div>
+                            </div>
+                            <div class="highlight">
+                                <div class="highlight-icon">
+                                    <i class="fas fa-cloud"></i>
+                                </div>
+                                <div>
+                                    <h4>Version Control</h4>
+                                    <p>Git, GitHub, collaboration</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-info" data-aos="fade-left">
+                    <div class="info-card">
+                        <h3><i class="fas fa-graduation-cap"></i> Education</h3>
+                        <div class="education-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-year">2024 - 2028</div>
+                                <div class="timeline-content">
+                                    <h4>B.Tech in Electronics & Computer Science</h4>
+                                    <p class="institution">University / College Name</p>
+                                    <p class="duration">Expected Graduation: 2026</p>
+                                    <div class="achievements">
+                                        <span class="achievement">Core CS Focus</span>
+                                        <span class="achievement">Engineering Projects</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-card">
+                        <h3><i class="fas fa-chart-line"></i> Quick Stats</h3>
+                        <div class="stats-grid">
+                            <div class="stat">
+                                <div class="stat-value">5+</div>
+                                <div class="stat-label">Projects Completed</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value">3</div>
+                                <div class="stat-label">Languages (Python, Java, JS)</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value">10K+</div>
+                                <div class="stat-label">Lines of Code</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-value">24/7</div>
+                                <div class="stat-label">Learning Mode</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">02.</span> Technical Expertise
+            </h2>
+            
+            <div class="skills-container">
+                <!-- Programming Languages -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="100">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Programming Languages</h3>
+                        <span class="category-progress">85%</span>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Java</span>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML/CSS</span>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frameworks & Tools -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="200">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Frameworks & Tools</h3>
+                        <span class="category-progress">80%</span>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Flask & Django</span>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Git & GitHub</span>
+                                <span class="skill-level">Advanced</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">MySQL / SQLite</span>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">REST APIs</span>
+                                <span class="skill-level">Basic</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 50%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Core Competencies (replaced AI) -->
+                <div class="skill-category" data-aos="fade-up" data-aos-delay="300">
+                    <div class="category-header">
+                        <div class="category-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Core Competencies</h3>
+                        <span class="category-progress">70%</span>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Problem Solving</span>
+                                <span class="skill-level">Basic</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">OOP</span>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">SQL</span>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Debugging</span>
+                                <span class="skill-level">Intermediate</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">03.</span> Featured Projects
+            </h2>
+            
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ai">AI/ML</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: Portfolio Website -->
+                <div class="project-card" data-category="fullstack" data-aos="fade-up">
+                    <div class="project-header">
+                        <div class="project-badge">
+                            <span class="badge badge-fullstack">Full Stack</span>
+                            <span class="badge badge-completed">Completed</span>
+                        </div>
+                        <h3>Portfolio Website</h3>
+                    </div>
+                    <p class="project-description">
+                        A modern, responsive portfolio website showcasing my skills and projects. Features 
+                        interactive UI, dark/light theme, daily coding tracker, and contact form with email integration.
+                    </p>
+                    <div class="project-features">
+                        <span><i class="fas fa-check"></i> Responsive Design</span>
+                        <span><i class="fas fa-check"></i> Theme Switcher</span>
+                        <span><i class="fas fa-check"></i> Coding Tracker</span>
+                    </div>
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>AOS</span>
+                        <span>Particles.js</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Hackathon47/portfolio" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2: AI Copilot Driver Alertness System -->
+                <div class="project-card" data-category="ai" data-aos="fade-up" data-aos-delay="100">
+                    <div class="project-header">
+                        <div class="project-badge">
+                            <span class="badge badge-ai">AI/ML</span>
+                            <span class="badge badge-completed">Completed</span>
+                        </div>
+                        <h3>AI Copilot Driver Alertness System</h3>
+                    </div>
+                    <p class="project-description">
+                        Real-time driver drowsiness detection using computer vision. Monitors eye closure and 
+                        head position to alert drivers before accidents.
+                    </p>
+                    <div class="project-features">
+                        <span><i class="fas fa-check"></i> Real-time Detection</span>
+                        <span><i class="fas fa-check"></i> OpenCV Integration</span>
+                        <span><i class="fas fa-check"></i> Audio Alerts</span>
+                    </div>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>OpenCV</span>
+                        <span>TensorFlow</span>
+                        <span>Dlib</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Hackathon47/AI-Copilot-Driver-Alertness-System" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                        <a href="https://hackathon47.github.io/AI-Copilot-Driver-Alertness-System" target="_blank" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Live Demo
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3: Advanced AI Healthcare Monitoring System -->
+                <div class="project-card" data-category="ai" data-aos="fade-up" data-aos-delay="200">
+                    <div class="project-header">
+                        <div class="project-badge">
+                            <span class="badge badge-ai">AI/ML</span>
+                            <span class="badge badge-completed">Completed</span>
+                        </div>
+                        <h3>Advanced AI Healthcare Monitoring System</h3>
+                    </div>
+                    <p class="project-description">
+                        Predictive health monitoring system that analyzes patient data to detect anomalies 
+                        and predict potential health risks using machine learning.
+                    </p>
+                    <div class="project-features">
+                        <span><i class="fas fa-check"></i> Predictive Analytics</span>
+                        <span><i class="fas fa-check"></i> Anomaly Detection</span>
+                        <span><i class="fas fa-check"></i> Data Visualization</span>
+                    </div>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Scikit-learn</span>
+                        <span>Flask</span>
+                        <span>Pandas</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Hackathon47/healthcare-ai" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Demo (private)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4: Amrit-EV -->
+                <div class="project-card" data-category="fullstack" data-aos="fade-up" data-aos-delay="300">
+                    <div class="project-header">
+                        <div class="project-badge">
+                            <span class="badge badge-fullstack">Full Stack</span>
+                            <span class="badge badge-inprogress">In Progress</span>
+                        </div>
+                        <h3>Amrit-EV</h3>
+                    </div>
+                    <p class="project-description">
+                        A showcase website for high-tech electric vehicles. Features interactive car displays, 
+                        specifications, and comparison tools. (README under development)
+                    </p>
+                    <div class="project-features">
+                        <span><i class="fas fa-check"></i> Vehicle Listings</span>
+                        <span><i class="fas fa-check"></i> Specs Comparison</span>
+                        <span><i class="fas fa-check"></i> Responsive UI</span>
+                    </div>
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>React (planned)</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/Hackathon47/Amrit-EV" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View Code
+                        </a>
+                        <a href="#" class="project-link">
+                            <i class="fas fa-external-link-alt"></i> Preview
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all" data-aos="fade-up">
+                <a href="https://github.com/Hackathon47?tab=repositories" target="_blank" class="btn btn-outline">
+                    <i class="fas fa-eye"></i> View All on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Coding Section (unchanged) -->
+    <section id="daily-coding" class="section daily-coding">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">04.</span> Coding Tracker
+                <span class="section-subtitle">Build consistent coding habits</span>
+            </h2>
+            
+            <div class="tracker-dashboard" data-aos="fade-up">
+                <!-- ... (same as before) ... -->
+                <!-- I'm keeping the full tracker code as it was, just copying the structure -->
+                <div class="dashboard-header">
+                    <div class="stats-overview">
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>Current Streak</h3>
+                                <div class="stat-value" id="streak-count">7 days</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>Tasks Completed</h3>
+                                <div class="stat-value" id="tasks-count">24</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-calendar-week"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>This Week</h3>
+                                <div class="stat-value" id="week-count">5 days</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <div class="stat-content">
+                                <h3>Longest Streak</h3>
+                                <div class="stat-value" id="longest-streak">21 days</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-content">
+                    <!-- Input Section -->
+                    <div class="input-section" data-aos="fade-right">
+                        <div class="input-card">
+                            <h3><i class="fas fa-plus-circle"></i> Add Today's Task</h3>
+                            <div class="input-group">
+                                <div class="input-with-icon">
+                                    <i class="fas fa-tasks"></i>
+                                    <input type="text" id="task-input" 
+                                           placeholder="What are you coding today? (e.g., Solve 5 DSA problems)">
+                                </div>
+                                <button id="add-task-btn" class="btn btn-primary">
+                                    <i class="fas fa-plus"></i> Add Task
+                                </button>
+                            </div>
+                            
+                            <div class="quick-tasks">
+                                <span class="quick-task-label">Quick Add:</span>
+                                <button class="quick-task-btn" data-task="Solve 3 DSA problems">
+                                    DSA Practice
+                                </button>
+                                <button class="quick-task-btn" data-task="Work on Flask API">
+                                    Backend Work
+                                </button>
+                                <button class="quick-task-btn" data-task="Learn new algorithm">
+                                    Learning
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="actions-card">
+                            <h3><i class="fas fa-bolt"></i> Quick Actions</h3>
+                            <div class="action-buttons">
+                                <button id="mark-complete-btn" class="btn btn-success">
+                                    <i class="fas fa-check"></i> Mark Today Complete
+                                </button>
+                                <button id="view-history-btn" class="btn btn-secondary">
+                                    <i class="fas fa-history"></i> View History
+                                </button>
+                                <button id="export-data-btn" class="btn btn-outline">
+                                    <i class="fas fa-download"></i> Export Data
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tasks List -->
+                    <div class="tasks-section" data-aos="fade-left">
+                        <div class="tasks-card">
+                            <div class="tasks-header">
+                                <h3><i class="fas fa-list-check"></i> Today's Tasks</h3>
+                                <span class="tasks-count" id="today-tasks-count">2 tasks</span>
+                            </div>
+                            <div class="tasks-list" id="tasks-list">
+                                <!-- Tasks will be loaded dynamically -->
+                                <div class="task-item">
+                                    <div class="task-checkbox">
+                                        <input type="checkbox" id="task1" checked>
+                                        <label for="task1"></label>
+                                    </div>
+                                    <div class="task-content">
+                                        <div class="task-title">Complete Flask API endpoints</div>
+                                        <div class="task-time">Added 2 hours ago</div>
+                                    </div>
+                                    <div class="task-actions">
+                                        <button class="task-action-btn edit-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="task-action-btn delete-btn">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="task-item">
+                                    <div class="task-checkbox">
+                                        <input type="checkbox" id="task2">
+                                        <label for="task2"></label>
+                                    </div>
+                                    <div class="task-content">
+                                        <div class="task-title">Solve 5 LeetCode problems</div>
+                                        <div class="task-time">Added 30 minutes ago</div>
+                                    </div>
+                                    <div class="task-actions">
+                                        <button class="task-action-btn edit-btn">
+                                            <i class="fas fa-edit"></i>
+                                        </button>
+                                        <button class="task-action-btn delete-btn">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Progress Chart -->
+                        <div class="progress-card">
+                            <h3><i class="fas fa-chart-bar"></i> Weekly Progress</h3>
+                            <div class="progress-chart">
+                                <div class="chart-bars">
+                                    <div class="chart-bar" data-day="Mon" data-value="80"></div>
+                                    <div class="chart-bar" data-day="Tue" data-value="60"></div>
+                                    <div class="chart-bar" data-day="Wed" data-value="90"></div>
+                                    <div class="chart-bar" data-day="Thu" data-value="70"></div>
+                                    <div class="chart-bar" data-day="Fri" data-value="85"></div>
+                                    <div class="chart-bar" data-day="Sat" data-value="95"></div>
+                                    <div class="chart-bar" data-day="Sun" data-value="40"></div>
+                                </div>
+                                <div class="chart-days">
+                                    <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span>
+                                    <span>Fri</span><span>Sat</span><span>Sun</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- History Section -->
+                <div class="history-section" data-aos="fade-up">
+                    <div class="history-card">
+                        <div class="history-header">
+                            <h3><i class="fas fa-calendar-alt"></i> Recent Activity</h3>
+                            <div class="history-filter">
+                                <select id="history-range">
+                                    <option value="7">Last 7 Days</option>
+                                    <option value="30">Last 30 Days</option>
+                                    <option value="90">Last 3 Months</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="history-list" id="history-list">
+                            <!-- History will be loaded dynamically -->
+                            <div class="history-item">
+                                <div class="history-date">Today</div>
+                                <div class="history-content">
+                                    <div class="history-task">Completed Flask API endpoints</div>
+                                    <div class="history-time">2 hours ago</div>
+                                </div>
+                                <div class="history-status completed">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="history-item">
+                                <div class="history-date">Yesterday</div>
+                                <div class="history-content">
+                                    <div class="history-task">Solved 5 DSA problems</div>
+                                    <div class="history-time">24 hours ago</div>
+                                </div>
+                                <div class="history-status completed">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">
+                <span class="title-number">05.</span> Get In Touch
+                <span class="section-subtitle">Let's build something amazing together</span>
+            </h2>
+            
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="contact-card">
+                        <h3><i class="fas fa-paper-plane"></i> Contact Information</h3>
+                        
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Email</h4>
+                                    <a href="mailto:kartikchaubey2@gmail.com">kartikchaubey2@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fab fa-github"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>GitHub</h4>
+                                    <a href="https://github.com/Hackathon47" target="_blank">github.com/Hackathon47</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fab fa-linkedin"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>LinkedIn</h4>
+                                    <a href="https://linkedin.com/in/kartik-chaubey12/" target="_blank">linkedin.com/in/kartik-chaubey12/</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fas fa-file-pdf"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Resume</h4>
+                                    <a href="assets/resume.pdf" download>Download PDF Resume</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-social">
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="social-icon">
+                                <i class="fab fa-dev"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-section" data-aos="fade-left">
+                    <div class="form-card">
+                        <h3><i class="fas fa-comment-dots"></i> Send a Message</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">
+                                    <i class="fas fa-user"></i> Your Name
+                                </label>
+                                <input type="text" id="name" name="name" required 
+                                       placeholder="Enter your full name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">
+                                    <i class="fas fa-envelope"></i> Email Address
+                                </label>
+                                <input type="email" id="email" name="email" required 
+                                       placeholder="Enter your email">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject">
+                                    <i class="fas fa-tag"></i> Subject
+                                </label>
+                                <input type="text" id="subject" name="subject" required 
+                                       placeholder="What is this regarding?">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">
+                                    <i class="fas fa-message"></i> Your Message
+                                </label>
+                                <textarea id="message" name="message" rows="5" required 
+                                          placeholder="Tell me about your project or inquiry..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                                <div class="submit-loader"></div>
+                            </button>
+                            
+                            <div class="form-status" id="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="#home" class="logo">
+                        <span class="logo-icon">{</span>KC<span class="logo-icon">}</span>
+                    </a>
+                    <p class="footer-tagline">
+                        Building the future, one line of code at a time.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Navigation</h4>
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#projects">Projects</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Resources</h4>
+                        <a href="#daily-coding">Coding Tracker</a>
+                        <a href="#contact">Contact</a>
+                        <a href="assets/resume.pdf" download>Resume</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Connect</h4>
+                        <a href="https://github.com/Hackathon47" target="_blank">GitHub</a>
+                        <a href="https://linkedin.com/in/kartik-chaubey12/" target="_blank">LinkedIn</a>
+                        <a href="mailto:kartikchaubey2@gmail.com">Email</a>
+                    </div>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to my newsletter for latest projects and insights</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Kartik Choube. All rights reserved.</p>
+                <div class="footer-tech">
+                    <span>Built with</span>
+                    <i class="fab fa-python" title="Python"></i>
+                    <i class="fas fa-flask" title="Flask"></i>
+                    <i class="fab fa-js" title="JavaScript"></i>
+                    <i class="fas fa-database" title="MySQL"></i>
+                </div>
+                <p class="footer-quote">
+                    "Code is like humor. When you have to explain it, it's bad." - Cory House
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="notificationToast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span class="toast-message"></span>
+        </div>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
